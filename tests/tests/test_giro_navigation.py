@@ -1,6 +1,6 @@
 import pytest
 import time
-import ui_components as ui
+import core.ui_components as ui
 from pages.base_mdi import BaseMDIWindow
 
 class TestGiroNavigation:

@@ -5,8 +5,8 @@ import time
 import subprocess
 import pytest
 from pywinauto import Desktop
-import ui_components as ui
-import time_components as now
+import core.ui_components as ui
+import core.time_components as now
 
 exe_path = r"S:\Recursos_Humanos\Giro.exe"
 work_dir = r"S:\Recursos_Humanos"

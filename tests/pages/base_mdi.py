@@ -1,5 +1,5 @@
 import time
-import ui_components as ui
+import core.ui_components as ui
 
 class BaseMDIWindow:
     def __init__(self, dashboard_window):
@@ -45,6 +45,14 @@ class BaseMDIWindow:
 
     def action_exit(self,active_window):
         active_window.type_keys("^{F4}")
+        time.sleep(0.5)
+        
+    def action_enter(self,active_window):
+        active_window.type_keys("{ENTER}")
+        time.sleep(0.5)
+        
+    def action_tab(self,active_window, key):
+        active_window.type_keys(f"'{key}'")
         time.sleep(0.5)
 
 
